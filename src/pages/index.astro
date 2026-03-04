@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/main.astro';
 import { Hero } from '@/components/Hero';
+import { LogoMarquee } from '@/components/LogoMarquee';
 import { Features } from '@/components/Features';
 import { Pricing } from '@/components/Pricing';
 import { Testimonials } from '@/components/Testimonials';
@@ -9,6 +10,7 @@ import { FAQ } from '@/components/FAQ';
 
 <Layout>
 	<Hero client:load />
+	<LogoMarquee client:load />
 	<Features client:load />
 	<Testimonials client:load />
 	<Pricing client:load />

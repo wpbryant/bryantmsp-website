@@ -3,27 +3,27 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Sarah Chen",
-    role: "CTO at TechCorp",
-    image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+    name: "Lori Finney",
+    role: "Multi-Dealer E-Commerce Director",
+    image: "https://williambryant.com/wp-content/uploads/2025/08/1674600869022-300x300.jpg",
     content:
-      "This platform transformed how we integrate AI into our products. The API is incredibly easy to use and the performance is outstanding.",
+      "I had the chance to met him and work with him this year. As a trainer for eLeads, he came to the rescue for us making a quick trip to the dealerships to help with several issues for our sales managers. William handled it great, got the issues settled had them on same page with him before he left. – That is a BIG task!",
     rating: 5,
   },
   {
-    name: "Marcus Rodriguez",
-    role: "Founder at StartupXYZ",
-    image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
+    name: "Champ Covington",
+    role: "VP of Strategic Development",
+    image: "https://williambryant.com/wp-content/uploads/2025/08/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png-944779268-300x300.png",
     content:
-      "We've tried several AI platforms, but this one stands out for its reliability and developer experience. Highly recommended!",
+      "William is a detailed internet manager who has a keen sense of a customers needs and wants. He is a striaght-shooter and someone who is honest in his approach to selling.",
     rating: 5,
   },
   {
-    name: "Emily Watson",
-    role: "Product Manager at InnovateLabs",
-    image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
+    name: "Glen Woodfin",
+    role: "Website Designer & SEO Consultant",
+    image: "https://williambryant.com/wp-content/uploads/2025/08/1516291850044-300x300.jpeg",
     content:
-      "The support team is fantastic and the documentation is comprehensive. We were able to integrate AI features in days, not weeks.",
+      "William is a self starter and has an incredible attention to details. In his early 20s, he innovated an internet marketing system for a local dealership and had great success leading to a management position. Though I’m over 20 years his senior, I’ve learned much from his perspective. His wisdom is beyond his years.",
     rating: 5,
   },
 ];

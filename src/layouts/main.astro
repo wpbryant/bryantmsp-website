@@ -3,8 +3,7 @@ import '../styles/global.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { CommandPalette } from '@/components/CommandPalette';
-import { CookieConsent } from '@/components/CookieConsent';
-const { title = "GenAI - Build the Future with AI" } = Astro.props;
+const { title = "Bryant Tech Partners - Managed Automotive IT Services" } = Astro.props;
 ---
 
 <html lang="en">
@@ -12,7 +11,7 @@ const { title = "GenAI - Build the Future with AI" } = Astro.props;
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="A modern, free Astro theme template for GenAI startups with dark/light mode toggle" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.png" />
 		<title>{title}</title>
 	</head>
 	<body>
@@ -22,6 +21,5 @@ const { title = "GenAI - Build the Future with AI" } = Astro.props;
 		</main>
 		<Footer />
 		<CommandPalette client:load />
-		<CookieConsent client:load />
 	</body>
 </html>

@@ -3,13 +3,16 @@
 	"description": "Bryant MSP website built with Astro",
 	"cloudflare": {
 		"label": "Astro Framework Starter",
-		"products": ["Workers"],
+		"products": [
+			"Workers"
+		],
 		"categories": [],
 		"preview_icon_url": "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/394ca3c9-d351-4036-035a-9f6dfa26dd00/public",
 		"preview_image_url": "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/f40a6577-eed5-4f3e-cef4-b5ef0a1be100/preview",
 		"publish": true
 	},
 	"dependencies": {
+		"@astrojs/check": "^0.9.6",
 		"@astrojs/cloudflare": "12.6.12",
 		"@astrojs/mdx": "4.3.12",
 		"@astrojs/react": "^3.6.2",
@@ -38,7 +41,7 @@
 		"tailwind-merge": "^2.5.5",
 		"tailwindcss": "^3.4.17",
 		"tailwindcss-animate": "^1.0.7",
-		"typescript": "5.9.3"
+		"typescript": "^5.9.3"
 	},
 	"devDependencies": {
 		"@types/node": "^22.12.0",
