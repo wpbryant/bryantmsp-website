@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import {
-  Brain,
-  Zap,
-  Shield,
+  ShieldCheck,
+  Server,
+  Piano,
   Code,
   Globe,
   Sparkles,
@@ -10,45 +10,45 @@ import {
 
 const features = [
   {
-    icon: Brain,
-    title: "Advanced AI Models",
+    icon: ShieldCheck,
+    title: "Security Hardening",
     description:
-      "Access state-of-the-art language models and neural networks for your applications.",
-    gradient: "from-purple-500 to-pink-500",
-  },
-  {
-    icon: Zap,
-    title: "Lightning Fast",
-    description:
-      "Optimized infrastructure ensures your AI queries are processed in milliseconds.",
-    gradient: "from-yellow-500 to-orange-500",
-  },
-  {
-    icon: Shield,
-    title: "Enterprise Security",
-    description:
-      "Bank-level encryption and compliance with SOC 2, GDPR, and HIPAA standards.",
+      "The 2024 CDK cyber-incident is the #1 reason I started this business. I saw dealers struggle and thought, never again.",
     gradient: "from-green-500 to-emerald-500",
   },
   {
-    icon: Code,
-    title: "Developer First",
+    icon: Server,
+    title: "Tech Simplification",
     description:
-      "Clean APIs, comprehensive docs, and SDKs in your favorite programming languages.",
+      "From back-end to front-end operations, there's too much competing tech in a dealership from too many vendors.",
+    gradient: "from-yellow-500 to-orange-500",
+  },
+  {
+    icon: Piano,
+    title: "Vendor Management",
+    description:
+      "Whether you need technical expertise when dealing with your vendors, or you just never want to talk to them again, we can help.",
+    gradient: "from-purple-500 to-pink-500",
+  },
+  {
+    icon: Code,
+    title: "Technical Training",
+    description:
+      "Tired of watching staff struggle with technology? Let us fill in those gaps.",
     gradient: "from-blue-500 to-cyan-500",
   },
   {
     icon: Globe,
-    title: "Global Scale",
+    title: "Remote Management",
     description:
-      "Deploy worldwide with edge locations across 6 continents for minimal latency.",
+      "Advanced tools allow us to monitor and correct issues 24/7 from anywhere so downtime is minimized.",
     gradient: "from-indigo-500 to-purple-500",
   },
   {
     icon: Sparkles,
-    title: "Auto-Optimization",
+    title: "Bespoke Solutions",
     description:
-      "Smart caching and model selection automatically optimize for cost and performance.",
+      "If you can dream it, we can build it. Whether it's using AI or just fixing an ineffeciency that technology can solve, we can provide the solution.",
     gradient: "from-pink-500 to-rose-500",
   },
 ];
@@ -80,9 +80,9 @@ export function Features() {
             transition={{ duration: 0.5 }}
             className="text-3xl md:text-5xl font-bold"
           >
-            Everything you need to{" "}
+            Smarter IT through{" "}
             <span className="bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
-              build with AI
+              AI-Powered Automation
             </span>
           </motion.h2>
           <motion.p
@@ -92,7 +92,8 @@ export function Features() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Powerful features designed to help you ship AI-powered products faster
+            Bryant goes beyond solving technology problems, to using automation tools to reduce manual work, cut costs, and solve dealership-specific problems 
+            faster than your generalist MSP.
           </motion.p>
         </div>
 

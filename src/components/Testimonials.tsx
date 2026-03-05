@@ -40,9 +40,9 @@ export function Testimonials() {
             transition={{ duration: 0.5 }}
             className="text-3xl md:text-5xl font-bold"
           >
-            Loved by{" "}
+            What others{" "}
             <span className="bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
-              developers
+              say
             </span>
           </motion.h2>
           <motion.p
