@@ -1,4 +1,4 @@
-import { Sparkles, Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Twitter, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { withBase } from "@/lib/utils";
 
@@ -11,13 +11,17 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500">
-                <Sparkles className="h-5 w-5 text-white" />
-              </div>
-              <span className="font-bold text-xl bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
-                GenAI
-              </span>
+            <div className="flex items-center">
+              <img
+                src="/branding/BTG_BigLogo_small.png"
+                alt="Bryant Technology Partners"
+                className="h-10 w-auto dark:hidden"
+              />
+              <img
+                src="/branding/BTG_BigLogo_small_dm.png"
+                alt="Bryant Technology Partners"
+                className="h-10 w-auto hidden dark:block"
+              />
             </div>
             <p className="text-sm text-muted-foreground">
               Simplify and secure your dealership technology.

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { withBase } from "@/lib/utils";
 
 export function Header() {
@@ -20,13 +20,17 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <nav className="container flex h-16 items-center justify-between">
         {/* Logo */}
-        <a href={withBase("/")} className="flex items-center space-x-2">
-          <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500">
-            <Sparkles className="h-5 w-5 text-white" />
-          </div>
-          <span className="font-bold text-xl bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
-            Bryant
-          </span>
+        <a href={withBase("/")} className="flex items-center">
+          <img
+            src="/branding/BTG_BigLogo_small.png"
+            alt="Bryant Technology Partners"
+            className="h-10 w-auto dark:hidden"
+          />
+          <img
+            src="/branding/BTG_BigLogo_small_dm.png"
+            alt="Bryant Technology Partners"
+            className="h-10 w-auto hidden dark:block"
+          />
         </a>
 
         {/* Desktop Navigation */}
