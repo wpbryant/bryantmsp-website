@@ -20,12 +20,14 @@ export function Footer() {
               </span>
             </div>
             <p className="text-sm text-muted-foreground">
-              Build the future with AI-powered solutions. Fast, secure, and
-              scalable.
+              Simplify and secure your dealership technology.
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Bryant Technology Partners, LLC. 187 N. Church St. Suite 205, Spartanburg, SC 29306.
             </p>
             <div className="flex gap-3">
               <a
-                href="https://github.com"
+                href="https://github.com/wpbryant"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"
